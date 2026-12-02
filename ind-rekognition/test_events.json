@@ -1,0 +1,5 @@
+{
+  "photo1": {"bucket": "ind-photos-cloud-student", "key": "photo1.jpg"},
+  "fake":   {"bucket": "ind-photos-cloud-student", "key": "fake.jpg"},
+  "big":    {"bucket": "ind-photos-cloud-student", "key": "big.jpg"}
+}

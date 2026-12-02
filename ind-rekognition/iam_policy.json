@@ -1,0 +1,1 @@
+{"Version":"2012-10-17","Statement":[{"Sid":"ReadPhotosFromBucket","Effect":"Allow","Action":"s3:GetObject","Resource":"arn:aws:s3:::ind-photos-cloud-student/*"},{"Sid":"RekognitionDetectLabels","Effect":"Allow","Action":"rekognition:DetectLabels","Resource":"*"},{"Sid":"RekognitionDetectModeration","Effect":"Allow","Action":"rekognition:DetectModerationLabels","Resource":"*"}]}
